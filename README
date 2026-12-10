@@ -20,3 +20,7 @@ Para executar o programa, é necessário ter o **Python 3** instalado na máquin
 O usuário deve inserir:
 - Um número entre 1 e 10
 Ao final, o programa irá mostrar a tabuada do número escolhido.
+
+## 🎓 Contexto acadêmico
+
+Projeto acadêmico desenvolvido como parte de atividades de formação em Desenvolvimento de Sistemas, com o objetivo de aplicar conhecimentos de programação, operações matemáticas e entrada e processamento de dados.
